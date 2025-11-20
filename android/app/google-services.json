@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "578689553981",
+    "project_id": "central-kitchens",
+    "storage_bucket": "central-kitchens.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578689553981:android:aaccdb08cd2fd42a9ebc54",
+        "android_client_info": {
+          "package_name": "com.centralkitchens.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh9AO0FjerzD7KiBhpAjVasZcXAYuB83o"
+        },
+        {
+          "current_key": "AIzaSyDe_W0GEuilrBMsZh7xW4EP7SJ8lzJE_cs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578689553981:android:39f5a59709958bef9ebc54",
+        "android_client_info": {
+          "package_name": "com.centralkitchens.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh9AO0FjerzD7KiBhpAjVasZcXAYuB83o"
+        },
+        {
+          "current_key": "AIzaSyDe_W0GEuilrBMsZh7xW4EP7SJ8lzJE_cs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578689553981:android:33ddfef6021bcece9ebc54",
+        "android_client_info": {
+          "package_name": "com.centralkitchens.restaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh9AO0FjerzD7KiBhpAjVasZcXAYuB83o"
+        },
+        {
+          "current_key": "AIzaSyDe_W0GEuilrBMsZh7xW4EP7SJ8lzJE_cs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
